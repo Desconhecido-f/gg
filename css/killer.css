@@ -1,0 +1,315 @@
+/* RESET E CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#exposto{
+    color: #FF6600;
+}
+html, body {
+    width: 100%;
+    /* background-color: #0d0d0d; */
+    color: #e0e0e0;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+#video-fundo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1000;
+    object-fit: cover;
+}
+
+header {
+    width: 100%;
+    height: 160px;
+    background-color: #1a1a1a;
+    background-image: url('../imagem/img-geral/logo.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+nav {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+nav a {
+    background-color: #880808;
+    color: #ffffff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+nav a:hover {
+    background-color: #b30000;
+    transform: translateY(-2px);
+}
+
+#pagina {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    padding: 30px;
+    background-color: #161616;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.8), 0 0 15px rgba(136, 8, 8, 0.15);
+}
+
+h1 {
+    color: #ffcc00;
+    margin-bottom: 25px;
+    font-size: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+h2 {
+    color: #ff3333;
+    text-align: center;
+    margin: 25px 0 15px 0;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.info {
+    width: 100%;
+    margin-bottom: 25px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.info p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+    color: #ccc;
+    text-align: justify;
+}
+
+.info ul {
+    margin: 10px 0 20px 25px;
+    color: #ddd;
+}
+
+.info li {
+    margin-bottom: 6px;
+}
+
+table.perks {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0 30px 0;
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+table.perks th {
+    background-color: #880808;
+    color: #ffffff;
+    padding: 12px 15px;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+table.perks td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    vertical-align: middle;
+    font-size: 0.95rem;
+}
+
+table.perks tr:last-child td {
+    border-bottom: none;
+}
+
+table.perks tr:hover td {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* Aumentamos a coluna para dar espaço para a imagem maior */
+table.perks td:nth-child(1) {
+    width: 120px; /* Aumentado de 90px para 120px */
+    text-align: center;
+}
+
+/* Aumentamos a imagem em si */
+table.perks td:nth-child(1) img {
+    width: 90px;  /* Aumentado de 65px para 90px */
+    height: 90px; /* Aumentado de 65px para 90px */
+    object-fit: contain; /* Evita que a imagem fique distorcida */
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.2s ease;
+}
+
+table.perks td:nth-child(1) img:hover {
+    transform: scale(1.1);
+}
+
+table.perks td:nth-child(2) {
+    width: 180px;
+    font-weight: bold;
+    color: #ffcc00;
+    text-align: center;
+}
+
+table.perks td:nth-child(3) {
+    text-align: justify;
+    color: #ccc;
+    line-height: 1.5;
+}
+
+#historia {
+    width: 100%;
+    background-color: #1e1e1e;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 4px solid #880808;
+    margin: 20px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#historia h3 {
+    color: #ff3333;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    text-align: left;
+}
+
+#historia p {
+    text-align: justify;
+    line-height: 1.7;
+    color: #bbb;
+    font-size: 0.95rem;
+}
+
+#bottomTopo {
+    display: inline-block;
+    margin-top: 30px;
+    transition: transform 0.3s ease;
+}
+
+.bloco-info {
+  background-color: #1a1a1a; /* Cor de fundo do bloco */
+  border-left: 4px solid #ff8c00; /* Linha de destaques na esquerda */
+  padding: 12px 16px; /* Espaçamento interno */
+  margin-bottom: 15px; /* Espaço entre blocos */
+  border-radius: 4px; /* Bordas levemente arredondadas */
+  color: #ffffff;
+}
+
+.bloco-info h4 {
+  margin: 0 0 8px 0;
+  color: #ff8c00;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.bloco-info p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+#bottomTopo img {
+    width: 160px;
+    height: auto;
+    cursor: pointer;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.6));
+}
+
+#bottomTopo:hover {
+    transform: translateY(-6px) scale(1.05); 
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+    color: #bbb;
+    background-color: #1a1a1a;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+#rodaPe {
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    #pagina {
+        width: 95%;
+        padding: 15px;
+    }
+
+    table.perks, table.perks tbody, table.perks tr, table.perks td, table.perks th {
+        display: block;
+        width: 100%;
+    }
+
+    table.perks tr {
+        margin-bottom: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        background-color: #181818;
+    }
+
+    table.perks th {
+        display: none;
+    }
+
+    table.perks td:nth-child(1),
+    table.perks td:nth-child(2),
+    table.perks td:nth-child(3) {
+        width: 100%;
+        text-align: center;
+    }
+
+    table.perks td:nth-child(3) {
+        text-align: justify;
+    }
+}

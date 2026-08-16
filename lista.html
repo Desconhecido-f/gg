@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/lista.css">
+</head>
+
+<body>
+    <header></header>
+
+    <section>
+        <video autoplay muted loop id="video-fundo">
+            <source src="video/video-faisca.mp4" type="video/mp4">
+        </video>
+        <h2 id="descricao">Como jogar de killer</h2>
+
+        <div class="slider-container"> 
+            <ol id="video-slider" class="slider-videos">
+            <li class="video-item ativo">
+                <video src="video/perseguicao.mp4" autoplay loop muted></video>
+                <span>Cace os sobreviventes</span>
+            </li>
+            <li class="video-item">
+                <video src="video/derrubar.mp4" loop muted></video>
+                <span>Derrube-os</span>
+            </li>
+            <li class="video-item">
+                <video src="video/gancho.mp4" loop muted></video>
+                <span>Prenda-los</span>
+            </li>
+        </ol>
+
+        <button class="seta anterior" onclick="mudarVideoManual(-1)">&#8249;</button>
+        <button class="seta proximo" onclick="mudarVideoManual(1)">&#8250;</button>
+    </div>
+
+
+        <main>
+            <h2>Dicas para melhorar a jogada de Killer:</h2>
+
+            <div class="container-dicas">
+                <a href="dicas.html#chase">
+                    <section class="card-dica">
+                        <h3 class="blocoTitulo">Chase</h3>
+                        <p class="blocoParagrafo">Se a perseguição estiver muito estendida, desista e procure outro sobrevivente</p>
+                    </section>
+                </a>
+                <a href="dicas.html#pressao">
+                    <section class="card-dica">
+                        <h3 class="blocoTitulo">Pressão</h3>
+                        <p class="blocoParagrafo">Para manter a pressão na partida, fique focado nos geradores e tente sempre manter a maior parte dos sobreviventes feridos ou/e enganchados.</p>
+                    </section>
+                </a>
+                <a href="dicas.html#perks">
+                    <section class="card-dica">
+                        <h3 class="blocoTitulo">Perks</h3>
+                        <p class="blocoParagrafo">Com cada killer tendo suas habilidades especiais, você deve escoler perks que combine com o killer que você escolheu</p>
+                    </section>
+                </a>
+                <a href="dicas.html#oferenda">
+                    <section class="card-dica">
+                        <h3 class="blocoTitulo">Oferenda</h3>
+                        <p class="blocoParagrafo">Existem vários tipos de oferenda. Tem as oferendas pra ganhar ponto de sangue, oferenda de mapa, oferenda de evento, etc.</p>
+                    </section>
+                </a>
+            </div>
+
+        </main>
+    </section>
+
+    <section>
+    <h2 id="tituloKiller">Lista de Killers</h2>
+
+    <div class="grid-killers">
+        <div class="card-killer">
+            <a href="killer.html?killer=trapper">
+                <img src="imagem/icon1/traper.png" alt="Killer Trapper do jogo Dead By Daylight">
+            </a>
+            <h3>Caçador<br>(Trapper)</h3>
+        </div>
+        <div class="card-killer">
+            <a href="killer.html?killer=wraith">
+                <img src="imagem/icon1/wraith.png" alt="Killer Wraith do jogo Dead By Daylight">
+            </a>
+            <h3>Espectro<br>(Wraith)</h3>
+        </div>
+        <div class="card-killer">
+            <a href="killer.html?killer=hillbilly">
+                <img src="imagem/icon1/hillbilly.png" alt="Killer Hillbilly do jogo Dead By Daylight">
+            </a>
+            <h3>Caipira<br>(Hillbilly)</h3>
+        </div>
+        <div class="card-killer">
+            <a href="killer.html?killer=nurse">
+                <img src="imagem/icon1/nurse.png" alt="Killer Nurse do jogo Dead By Daylight">
+            </a>
+            <h3>Enfermeira<br>(Nurse)</h3>
+        </div>
+        <div class="card-killer">
+            <a href="killer.html?killer=huntress">
+                <img src="imagem/icon1/huntress.png" alt="Killer Huntress do jogo Dead By Daylight">
+            </a>
+            <h3>Caçadora<br>(Huntress)</h3>
+        </div>
+        <div class="card-killer">
+            <a href="killer.html?killer=hag">
+                <img src="imagem/icon1/hag.png" alt="Killer Hag do jogo Dead By Daylight">
+            </a>
+            <h3>Bruxa<br>(Hag)</h3>
+        </div>
+        <div class="card-killer">
+            
+            <a href="killer.html?killer=doctor">
+                <img src="imagem/icon1/doctor.png" alt="Killer Doctor do jogo Dead By Daylight">
+            </a>
+            
+            <h3>Doutor<br>(Doctor)</h3>
+            </div>
+        <div class="card-killer">
+            <a href="killer.html?killer=plague">
+                <img src="imagem/icon1/plague.png" alt="Killer Shape do jogo Dead By Daylight">
+            </a>
+            <h3>Praga<br>(Plague)</h3>
+        </div>
+        <div class="card-killer">
+            <a href="killer.html?killer=knight">
+            <img src="imagem/icon1/knight.png" alt="Killer Knight do jogo Dead By Daylight">
+        </a>
+            <h3>Cavaleiro<br>(Knight)</h3>
+</div>
+        <div class="card-killer">
+            <a href="killer.html?killer=twins">
+                <img src="imagem/icon1/twins.png" alt="Killer Nightmare do jogo Dead By Daylight">
+            </a>
+            <h3>Gêmeos<br>(Twins)</h3>
+        </div>
+    </div>
+</section>
+
+    <footer>
+        <b id="rodaPe">Instagram: @Mr.kibe - Coringas@2026</b>
+     </footer>
+<script src="javaScript/lista.js"></script>
+</body>
+</html>

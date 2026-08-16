@@ -1,0 +1,235 @@
+/* ==========================================================================
+   DEAD BY DAYLIGHT - PÁGINA DE DICAS (dicas.css)
+   ========================================================================== */
+
+/* Importação de fontes temáticas estilo game/terror */
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@500;700&family=Yantramanav:wght@300;400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  /* background-color: #0b0c10; */ /* <-- Comente ou remova */
+  /* background-image: radial-gradient(circle at center, #1a1c23 0%, #08080a 100%); */ /* <-- Comente ou remova */
+  color: #c5c6c7;
+  font-family: 'Yantramanav', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  padding: 0;
+}
+
+#video-fundo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1000;
+    object-fit: cover;
+}
+
+header {
+  width: 100%;
+  height: 180px;
+  background-color: #1a1a1a;
+  background-image: url('../imagem/img-geral/logo.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center; /* <--- Adicione esta linha */
+  margin: 20px 0;
+}
+nav a {
+  background-color: #880808;
+  color: #ffffff;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+nav a:hover {
+  background-color: #b30000;
+  transform: translateY(-2px);
+}
+
+#pagina {
+  max-width: 900px;
+  margin: 20px auto 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+#pagina > section {
+  background: rgba(18, 18, 22, 0.9);
+  border: 1px solid #2a2b36;
+  border-left: 5px solid #ff1e27;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7), 0 0 15px rgba(255, 30, 39, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#pagina > section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8), 0 0 20px rgba(255, 30, 39, 0.2);
+}
+
+h2 {
+  font-family: 'Teko', sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  color: #ffcc00;
+  text-transform: uppercase;
+  border-bottom: 2px solid #2a2b36;
+  padding-bottom: 8px;
+  margin-bottom: 25px;
+  text-shadow: 0 0 10px rgba(255, 204, 0, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+h2::before {
+  content: "✦";
+  color: #ff1e27;
+  font-size: 1.6rem;
+}
+
+h4 {
+  font-family: 'Teko', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+  color: #ff3b42;
+  margin-top: 22px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+p {
+  color: #d1d2d6;
+  margin-bottom: 15px;
+  font-weight: 300;
+  text-align: justify;
+}
+
+ul {
+  list-style: none;
+  margin: 10px 0 15px 10px;
+}
+
+li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  color: #e0e0e0;
+}
+
+li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #ff1e27;
+  font-weight: bold;
+}
+
+
+#bottomTopo {
+  display: block;
+  margin: 20px auto; /* O 'auto' nas laterais centraliza o elemento */
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+#bottomTopo img {
+  width: 160px;
+  height: auto;
+  cursor: pointer;
+  display: block; /* <--- Remove a folga extra do rodapé da imagem */
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.6));
+}
+
+#bottomTopo:hover {
+  transform: translateY(-6px) scale(1.05); 
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+  color: #bbb;
+  background-color: #1a1a1a;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+#rodaPe {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  #pagina > section {
+    padding: 20px 15px;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  h4 {
+    font-size: 1.4rem;
+  }
+  header {
+    height: 120px;
+}
+
+.slider-videos {
+    height: 250px;
+}
+
+.card-dica {
+    width: 100%;
+    max-width: 280px;
+    height: 160px;
+}
+
+.grid-killers {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 15px;
+}
+
+.seta {
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+}
+}
